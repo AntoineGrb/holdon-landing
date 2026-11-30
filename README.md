@@ -2,6 +2,64 @@
 
 > Une application Android de bien-être numérique qui aide à reprendre le contrôle de son attention
 
+Ce repo contient le **site vitrine** de l'app ([hold-on-app.com](https://hold-on-app.com)) : un site statique (HTML/CSS/JS, sans build), hébergé sur un VPS.
+
+## Déploiement du site
+
+### Architecture sur le VPS
+
+| Élément | Emplacement |
+| --- | --- |
+| Clone du repo | `/opt/holdon-landing` |
+| Fichiers servis (en ligne) | `/var/www/holdon` |
+| Serveur web | Conteneur Docker `holdon-caddy` (image `caddy:2`), HTTPS automatique |
+| docker-compose + Caddyfile | `/home/ubuntu/holdon/` |
+
+Caddy sert `/var/www/holdon`, monté dans le conteneur sur `/srv/holdon`. Le site en ligne change **dès que les fichiers y sont copiés** : pas besoin de redémarrer ni de lancer `docker compose up`.
+
+### Mettre à jour le site
+
+1. Merger les changements sur `main` et les pousser sur GitHub.
+2. Sur le VPS :
+
+```bash
+cd /opt/holdon-landing
+git pull origin main
+
+# Sauvegarde de la version en ligne
+sudo cp -a /var/www/holdon /var/www/holdon.bak-$(date +%F)
+
+# Essai à blanc : liste ce qui serait copié ou supprimé
+sudo rsync -avn --delete --exclude='.*' --exclude='README.md' ./ /var/www/holdon/
+
+# Copie réelle
+sudo rsync -av --delete --exclude='.*' --exclude='README.md' ./ /var/www/holdon/
+```
+
+`--exclude='.*'` écarte `.git`, `.claude`, `.gitignore`… `--delete` supprime de `/var/www/holdon` les fichiers qui n'existent plus dans le repo.
+
+3. Vérifier sur https://hold-on-app.com avec Ctrl+Shift+R (rechargement sans cache), puis ouvrir la console (F12) : il ne doit pas y avoir d'erreur « Content Security Policy ».
+
+### Revenir en arrière
+
+```bash
+ls -d /var/www/holdon.bak-*            # lister les sauvegardes
+sudo rsync -a --delete /var/www/holdon.bak-AAAA-MM-JJ/ /var/www/holdon/
+```
+
+Supprimer de temps en temps les vieilles sauvegardes : `sudo rm -rf /var/www/holdon.bak-AAAA-MM-JJ`.
+
+### Modifier la config Caddy (headers, CSP, redirections)
+
+```bash
+nano /home/ubuntu/holdon/Caddyfile
+docker exec holdon-caddy caddy reload --config /etc/caddy/Caddyfile
+```
+
+- Éditer avec `nano`, pas avec `sed -i` : le Caddyfile est monté comme fichier seul, et `sed -i` le recrée, donc le conteneur continuerait à voir l'ancienne version. En cas de doute, vérifier avec `docker exec holdon-caddy cat /etc/caddy/Caddyfile`, ou lancer `docker restart holdon-caddy`.
+- La CSP doit garder `'unsafe-inline'` dans `style-src`, car la page utilise des blocs `<style>` et des attributs `style="..."`. Si un script, une police ou une image vient d'un nouveau domaine externe, il faut aussi l'ajouter à la CSP.
+- Le bloc `@hidden path_regexp /\.` renvoie une 404 pour les chemins qui commencent par un point (`.git`, etc.).
+
 ## Vue d'ensemble
 
 HoldOn intercepte l'ouverture d'applications addictives (réseaux sociaux, etc.) et affiche un écran méditatif de quelques secondes. Cela permet à l'utilisateur de :
