@@ -266,5 +266,126 @@
     "section13_text": "Si une disposition de ces Conditions d'utilisation est jugée invalide ou inapplicable, les autres dispositions resteront en vigueur.",
     "section14_title": "14. Contact",
     "section14_intro": "Pour toute question concernant ces Conditions d'utilisation, vous pouvez nous contacter à :"
+  },
+  "home": {
+    "skip": "Aller au contenu",
+    "nav": {
+      "how": "Fonctionnement",
+      "meditations": "Méditations",
+      "science": "Science",
+      "pricing": "Tarifs"
+    },
+    "cta": "Télécharger sur Google Play",
+    "hero": {
+      "notice": "Gratuit sur Android 7.0 et plus",
+      "title": "Méditer avant vos réseaux sociaux",
+      "lead": "Quand vous ouvrez Instagram, TikTok ou YouTube, HoldOn affiche quelques secondes de respiration. Ensuite, vous choisissez : continuer ou revenir à l'instant présent.",
+      "second": "Voir les méditations",
+      "demo": "Lancer la démo",
+      "screen_alt": "Écran de respiration de HoldOn avant l'ouverture de TikTok : un cercle qui grandit et rétrécit, puis deux choix"
+    },
+    "screen": {
+      "before_tiktok": "Avant TikTok",
+      "breathe": "Inspire profondément",
+      "back": "Retour à l'instant présent",
+      "continue_tiktok": "Continuer vers TikTok",
+      "before_youtube": "Avant YouTube",
+      "done": "Pause terminée",
+      "continue_yt": "Continuer vers YouTube"
+    },
+    "problem": {
+      "title": "Des apps conçues pour capter votre attention",
+      "text": "Le problème n'est pas votre volonté. Des équipes d'ingénieurs optimisent notifications, fils infinis et algorithmes pour vous faire revenir.",
+      "fact1": "96 consultations du téléphone par jour en moyenne",
+      "fact2": "4h30 d'écran par jour en moyenne",
+      "fact3": "70 % des ouvertures d'apps sont automatiques",
+      "link": "Voir comment HoldOn fonctionne",
+      "list_alt": "Écran de sélection de HoldOn : YouTube 3 h par jour, LinkedIn 1 h 30, Messenger 1 h, Facebook 1 h, Spotify 45 min"
+    },
+    "list": {
+      "search": "Rechercher une app…",
+      "popular": "Apps populaires",
+      "all": "Toutes les apps",
+      "u1": "3h/jour",
+      "u2": "1h30/jour",
+      "u3": "1h/jour",
+      "u5": "45min/jour"
+    },
+    "how": {
+      "title": "Une pause en 3 étapes. <span class=\"muted\">Le dernier mot vous revient.</span>",
+      "s1_title": "Choisissez vos apps",
+      "s1_text": "Sélectionnez les applications où vous voulez une pause : réseaux sociaux, jeux, vidéo.",
+      "s2_title": "Une pause de 5 à 12 secondes",
+      "s2_text": "À l'ouverture d'une app choisie, un court exercice de pleine conscience s'affiche avant l'app.",
+      "s3_title": "Continuer vers l'app, ou revenir",
+      "s3_text": "Après la pause, vous continuez vers l'app ou revenez à l'instant présent. C'est vous qui décidez.",
+      "s1_alt": "Liste d'apps avec un interrupteur : Instagram et TikTok activés, YouTube en cours d'activation",
+      "s2_alt": "Écran de respiration avec un compte à rebours de 8 secondes",
+      "s3_alt": "Deux boutons après la pause : retour à l'instant présent, ou continuer vers YouTube"
+    },
+    "statement": {
+      "title": "Pause. Respire. Choisis.",
+      "text": "HoldOn ne vous juge pas et ne bloque rien. Il vous donne un instant de pause, puis vous rend la main.",
+      "video_alt": "Démo de l'app HoldOn : choisir les apps à surveiller"
+    },
+    "med": {
+      "title": "3 types de méditations. <span class=\"muted\">Chaque ouverture d'app devient une occasion de se recentrer.</span>",
+      "b_title": "Pause respiration",
+      "b_text": "Un cercle grandit et rétrécit : inspirez avec lui, expirez avec lui.",
+      "b_msg": "Respire",
+      "b_tag": "Inspiration · expiration",
+      "s_title": "Pause sons",
+      "s_text": "Fermez les yeux un instant et identifiez les sons autour de vous.",
+      "s_msg": "Identifie 3 sons distincts",
+      "s_tag": "Ancrage sensoriel",
+      "c_title": "Pause sensations",
+      "c_text": "Sentez vos pieds sur le sol, vos mains, votre respiration.",
+      "c_msg": "Où sont tes pieds ?",
+      "c_tag": "Body scan rapide",
+      "b_alt": "Écran Respiration : un cercle qui pulse sur un dégradé bleu",
+      "s_alt": "Écran Sons : des ondes concentriques sur un dégradé vert",
+      "c_alt": "Écran Sensations : des particules flottantes sur un dégradé orange"
+    },
+    "sci": {
+      "title": "Ce que dit la recherche sur la pause",
+      "lead": "Une approche appuyée par les neurosciences et la psychologie du comportement.",
+      "c1_title": "La pause élargit l'espace avant la réponse",
+      "c1_text": "Entre l'envie d'ouvrir une app et le geste, il existe un espace. HoldOn l'élargit de quelques secondes pour que vous choisissiez au lieu de réagir.",
+      "c1_cite": "Viktor Frankl, « Man's Search for Meaning »",
+      "c2_title": "Moins de 10 minutes réduisent l'impulsivité",
+      "c2_text": "De courtes pratiques de pleine conscience réduisent nettement les comportements impulsifs et améliorent l'autorégulation.",
+      "c2_cite": "Journal of Cognitive Enhancement, 2019",
+      "c3_title": "Confirmer l'ouverture d'une app coupe l'automatisme",
+      "c3_text": "Devoir confirmer son choix fait passer du pilote automatique au mode conscient. Cette petite friction suffit souvent à briser le cycle.",
+      "c3_cite": "BJ Fogg, Stanford Behavior Design Lab",
+      "c4_title": "Une pause respirée active le parasympathique",
+      "c4_text": "Respirer lentement réduit le stress et l'anxiété qui nous poussent souvent vers le téléphone.",
+      "c4_cite": "Harvard Medical School"
+    },
+    "price": {
+      "title": "Tarifs. <span class=\"muted\">Pas d'abonnement, pas de frais cachés.</span>",
+      "lead": "Dans les deux versions",
+      "inc1": "3 types de méditations",
+      "inc2": "Configuration en 2 minutes",
+      "inc3": "Aucun compte, ni email ni mot de passe",
+      "inc4": "Fonctionne hors ligne",
+      "inc5": "Aucune publicité, jamais",
+      "inc6": "Données 100 % privées, sur votre téléphone",
+      "link": "Lire la politique de confidentialité",
+      "free_title": "Gratuit",
+      "free_for": "Pour essayer la pause sur une app",
+      "free_f1": "1 application surveillée",
+      "free_f2": "Durée de pause personnalisable",
+      "prem_title": "Premium",
+      "prem_for": "Pour toutes les apps qui vous retiennent",
+      "prem_badge": "Achat unique, à vie",
+      "prem_f1": "Applications illimitées",
+      "prem_f2": "Personnalisation avancée",
+      "prem_f3": "Toutes les futures fonctionnalités",
+      "prem_f4": "Le soutien d'un développeur indépendant",
+      "req": "Premium s'achète ensuite dans l'app et se restaure sur un nouvel appareil. Android 7.0 et plus, environ 30 Mo.",
+      "free_apps": "Une app surveillée : TikTok",
+      "prem_apps": "Autant d'apps que vous voulez : TikTok, Instagram, YouTube, Facebook, LinkedIn, Messenger"
+    }
   }
 }
